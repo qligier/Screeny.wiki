@@ -3,11 +3,8 @@ Welcome to the Screeny wiki!
 This app runs on a [TickerXL](https://www.veeb.ch/store/p/tickerxl).
 
 Some resources:
-* [s](https://www.veeb.ch/updatexl)
-* [https://github.com/gnzzz/IT8951/tree/master](https://github.com/gnzzz/IT8951/tree/master)
-
-Simple e-ink dashboard.
-gnzzz/IT8951. node.js package for e-papers controlled by IT8951
-speedyg0nz/MagInkCal. E-Ink Magic Calendar that automatically syncs to Google Calendar.
-Updating your TickerXL.
-txoof/epd_display. E Paper Display Loop
+* [Updating your TickerXL](https://www.veeb.ch/updatexl).
+* [gnzzz/IT8951](https://github.com/gnzzz/IT8951/tree/master). node.js package for e-papers controlled by IT8951
+* [speedyg0nz/MagInkCal](https://github.com/speedyg0nz/MagInkCal). E-Ink Magic Calendar that automatically syncs to Google Calendar.
+* [Simple e-ink dashboard](https://core-electronics.com.au/projects/simple-e-ink-dashboard).
+* [txoof/epd_display](https://github.com/txoof/epd_display). E Paper Display Loop
